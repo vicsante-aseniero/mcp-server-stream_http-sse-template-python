@@ -1,0 +1,20 @@
+[project]
+name = "mcp-server-template"
+version = "2.0.0"
+description = "A Python MCP Server Template for Weather"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.24.0",
+    "httpx>=0.27.0",
+    "starlette>=0.45.3",
+    "uvicorn>=0.34.0",
+    "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mcp_server"]
